@@ -57,4 +57,4 @@ This is where the majority of published mechanistic interpretability findings cu
 - Wang et al. (2022). *Interpretability in the Wild: a Circuit for Indirect Object Identification.* [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)
 - Meng et al. (2022). *Locating and Editing Factual Associations in GPT.* [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
 - Conmy et al. (2023). *Towards Automated Circuit Discovery for Mechanistic Interpretability.* [arXiv:2304.14997](https://arxiv.org/abs/2304.14997)
-- Miller et al. (2024). *Faithfulness Metrics for Circuit Discovery.* [arXiv:2407.08734](https://arxiv.org/abs/2407.08734)
+- Miller et al. (2024). *Transformer Circuit Faithfulness Metrics are not Robust.* [arXiv:2407.08734](https://arxiv.org/abs/2407.08734)

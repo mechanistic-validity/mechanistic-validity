@@ -28,7 +28,7 @@ Formally, let $H_1, H_2, \ldots, H_n$ be competing mechanistic hypotheses for be
 > **Competing accounts:** (1) Variable binding — tracking which variable name maps to which argument position. (2) Positional copying — copying from a fixed offset regardless of variable identity.
 > **Evidence status:** Activation patching results are consistent with both accounts. Neither predicts distinct behavior on the tested prompts.
 > **Discriminating experiment:** Test on prompts where variable names are reordered relative to argument positions — the two accounts predict different outputs.
-> **Scope:** GPT-2 Small, Python docstring completion, Heimersheim & Janiak prompt distribution
+> **Scope:** 4-layer attention-only transformer, Python docstring completion, Heimersheim & Janiak prompt distribution
 
 ## Minimum reporting for this label
 
@@ -48,7 +48,7 @@ Formally, let $H_1, H_2, \ldots, H_n$ be competing mechanistic hypotheses for be
 
 ## Characteristic occupants
 
-- **Docstring Circuit** ([Heimersheim & Janiak, 2023](https://arxiv.org/abs/2307.13057)) — variable binding vs. positional copying accounts both consistent with observed patching results
+- **Docstring Circuit** ([Heimersheim & Janiak, 2023](https://www.alignmentforum.org/posts/u6KXXmKFbXfWzoAXn/a-circuit-for-python-docstrings-in-a-4-layer-attention-only)) — variable binding vs. positional copying accounts both consistent with observed patching results
 - **IOI S-inhibition heads** — inhibition vs. attention-sink accounts both predict the observed attention patterns; targeted intervention on sink tokens would discriminate
 - **Superposition vs. polysemanticity** in real (non-toy) models — whether observed feature interference is superposition (geometric packing) or polysemanticity (intrinsic multi-functionality) remains underdetermined in many cases
 
@@ -58,6 +58,6 @@ Underdetermined does not mean "bad evidence." A claim can rest on strong causal 
 
 ## Key references
 
-- Heimersheim & Janiak (2023). *A Circuit for Python Docstrings in a 4-Layer Attention-Only Transformer.* [arXiv:2307.13057](https://arxiv.org/abs/2307.13057)
+- Heimersheim & Janiak (2023). *A Circuit for Python Docstrings in a 4-Layer Attention-Only Transformer.* [Alignment Forum](https://www.alignmentforum.org/posts/u6KXXmKFbXfWzoAXn/a-circuit-for-python-docstrings-in-a-4-layer-attention-only)
 - Elhage et al. (2022). *Toy Models of Superposition.* [arXiv:2209.10652](https://arxiv.org/abs/2209.10652)
 - Lakatos, I. (1978). *The Methodology of Scientific Research Programmes.* [doi:10.1017/CBO9780511621123](https://doi.org/10.1017/CBO9780511621123)

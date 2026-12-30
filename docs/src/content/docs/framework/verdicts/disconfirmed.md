@@ -65,7 +65,7 @@ Individual criteria are Disconfirmed more often than whole claims. IOI's stabili
 
 ## Key references
 
-- Miller et al. (2024). *Faithfulness Metrics for Circuit Discovery.* [arXiv:2407.08734](https://arxiv.org/abs/2407.08734)
+- Miller et al. (2024). *Transformer Circuit Faithfulness Metrics are not Robust.* [arXiv:2407.08734](https://arxiv.org/abs/2407.08734)
 - Meng et al. (2022). *Locating and Editing Factual Associations in GPT.* [arXiv:2202.05262](https://arxiv.org/abs/2202.05262)
 - GRADE Working Group (2004). *Grading quality of evidence and strength of recommendations.* [doi:10.1136/bmj.328.7454.1490](https://doi.org/10.1136/bmj.328.7454.1490)
 - Hill, A. B. (1965). *The Environment and Disease: Association or Causation?* [doi:10.1177/003591576505800503](https://doi.org/10.1177/003591576505800503)

@@ -61,7 +61,7 @@ The twelve criteria fall into five blocks:
 
 **IOI circuit specificity (I4).** Wang et al. (2022) discovered the IOI circuit on a specific set of prompts. Wu et al. (2026) test transfer within the task, across prompt templates: per-sample circuits of 712 and 754 edges share a Jaccard index of 0.126, and patching one sample with another sample's circuit moves the probability difference from $+0.120$ to $-0.224$. The circuit is specific to the prompt sample, not to the task.
 
-**Circuit non-uniqueness (I5).** Chen et al. (2024) found two circuits for IOI in GPT-2 Small, both achieving 100% faithfulness, sharing 4.1% of edges. The existence of multiple high-faithfulness circuits for the same behavior means that presenting one circuit as *the* mechanism for the behavior fails rival mechanism exclusion. The appropriate claim is "a sufficient mechanism," not "the mechanism."
+**Circuit non-uniqueness (I5).** [Chen et al. (2026)](https://arxiv.org/abs/2605.12671) found two circuits for IOI in GPT-2 Small, both achieving 100% task accuracy, sharing 4.1% of edges and 64.2% of nodes. The existence of multiple high-faithfulness circuits for the same behavior means that presenting one circuit as *the* mechanism for the behavior fails rival mechanism exclusion. The appropriate claim is "a sufficient mechanism," not "the mechanism."
 
 ## Cross-Disciplinary Foundations
 

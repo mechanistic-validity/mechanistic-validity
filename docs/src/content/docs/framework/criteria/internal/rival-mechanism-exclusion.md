@@ -29,9 +29,9 @@ Satisfied when either:
 
 A claim can pass V3 Alternative level (no better interpretation of the evidence exists) while failing I5 Rival mechanism exclusion (a different set of components produces the same behavior equally well). This is the "a circuit vs. the circuit" distinction.
 
-## The Méloux et al. problem
+## Evidence of non-unique circuits
 
-[Méloux et al. (2024)](https://arxiv.org/abs/2407.07498) demonstrated that multiple distinct circuits can achieve comparable faithfulness on the same task in the same model. The IOI circuit identified by Wang et al. is *a* sufficient mechanism for IOI, but alternative head sets also achieve high faithfulness. This finding does not invalidate the original circuit — it invalidates the implicit uniqueness claim.
+[Méloux et al. (2025)](https://arxiv.org/abs/2502.20914) enumerated every circuit in multi-layer perceptrons trained on Boolean functions and found that multiple circuits replicate the behavior of the same network. [Chen et al. (2026)](https://arxiv.org/abs/2605.12671) found the same for IOI in GPT-2 Small: two circuits each reach 100% task accuracy while sharing 4.1% of their edges and 64.2% of their nodes, so they differ mainly in how information flows between components. The IOI circuit identified by Wang et al. is therefore *a* sufficient mechanism for IOI, and other circuits are also sufficient. This finding does not invalidate the original circuit — it invalidates the implicit uniqueness claim.
 
 Without I5 Rival mechanism exclusion, a researcher who finds a faithful circuit has no obligation to test alternatives. The circuit is reported as "the IOI circuit" (definite article implying uniqueness) when the evidence only supports "an IOI circuit" (indefinite article implying sufficiency without uniqueness).
 

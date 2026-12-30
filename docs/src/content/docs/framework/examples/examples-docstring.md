@@ -16,7 +16,7 @@ This page is an exploratory reading, not part of the paper. It applies the frame
 :::
 
 
-[Heimersheim & Janiak (2023)](https://arxiv.org/abs/2307.13057) identify eight attention heads in a **4-layer attention-only transformer** that predict the next argument name in a Python docstring. Fuzzy previous-token heads and a positional head set up an induction step, and argument movers carry the name from the definition line to the output position. The claimed mechanism tracks which variable names are bound to which argument positions and retrieves the correct name at the appropriate docstring location.
+[Heimersheim & Janiak (2023)](https://www.alignmentforum.org/posts/u6KXXmKFbXfWzoAXn/a-circuit-for-python-docstrings-in-a-4-layer-attention-only) identify eight attention heads in a **4-layer attention-only transformer** that predict the next argument name in a Python docstring. Fuzzy previous-token heads and a positional head set up an induction step, and argument movers carry the name from the definition line to the output position. The claimed mechanism tracks which variable names are bound to which argument positions and retrieves the correct name at the appropriate docstring location.
 
 This is interesting as a case study because it operates in a specific domain (code) and raises questions about whether "variable binding" is the right construct or whether the circuit is doing something simpler (positional copying).
 

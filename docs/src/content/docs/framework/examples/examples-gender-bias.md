@@ -16,7 +16,7 @@ This page is an exploratory reading, not part of the paper. It applies the frame
 :::
 
 
-[Vig et al. (2020)](https://arxiv.org/abs/2010.06032) use causal mediation analysis to identify the attention heads and neurons that mediate gender bias in GPT-2, decomposing the effect of a gendered intervention into a natural direct effect and a natural indirect effect routed through named components. The claim audited here is theirs: gender bias is sparsely mediated, and ten of 144 heads reproduce the effect of intervening on all of them.
+[Vig et al. (2020)](https://arxiv.org/abs/2004.12265) use causal mediation analysis to identify the attention heads and neurons that mediate gender bias in GPT-2, decomposing the effect of a gendered intervention into a natural direct effect and a natural indirect effect routed through named components. The claim audited here is theirs: gender bias is sparsely mediated, and ten of 144 heads reproduce the effect of intervening on all of them.
 
 The wider debiasing literature — a "gender direction" in embeddings [Bolukbasi et al. 2016](https://arxiv.org/abs/1607.06520), iterative nullspace projection [Ravfogel et al. 2020] — makes the stronger claim that bias can be surgically removed. That claim is not the one scored below, and where the two diverge the difference is noted.
 

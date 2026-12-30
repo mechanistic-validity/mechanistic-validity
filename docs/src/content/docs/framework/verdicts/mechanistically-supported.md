@@ -56,5 +56,5 @@ Sufficiency is method-dependent. The complement ablation method (zero, mean, res
 - Olsson et al. (2022). *In-context Learning and Induction Heads.* [arXiv:2209.11895](https://arxiv.org/abs/2209.11895)
 - Hanna et al. (2023). *How does GPT-2 compute greater-than?* [arXiv:2305.00586](https://arxiv.org/abs/2305.00586)
 - McDougall et al. (2023). *Copy Suppression.* [arXiv:2310.04625](https://arxiv.org/abs/2310.04625)
-- Miller et al. (2024). *Faithfulness Metrics for Circuit Discovery.* [arXiv:2407.08734](https://arxiv.org/abs/2407.08734)
+- Miller et al. (2024). *Transformer Circuit Faithfulness Metrics are not Robust.* [arXiv:2407.08734](https://arxiv.org/abs/2407.08734)
 - Wang et al. (2022). *Interpretability in the Wild.* [arXiv:2211.00593](https://arxiv.org/abs/2211.00593)

@@ -124,7 +124,7 @@ The semantics of an ablation study depend on the counterfactual distribution —
 
 The practical consequence is that ablation type must be reported as part of the claim, not relegated to a methods appendix. "Head 9.1 is necessary for IOI (zero ablation)" and "Head 9.1 is necessary for IOI (resample ablation)" are different claims with different evidential force.
 
-**Failure modes.** *Bottleneck confound* — the component is necessary because many computations route through it, not because it implements the target one. *Off-manifold disruption* — zero or mean ablation pushes activations outside the training distribution. *Hydra effect* ([McGrath et al. 2023](https://arxiv.org/abs/2312.09230)) — the mechanism is distributed, and removing one component triggers compensatory activation in another. *Single-metric coupling* — logit difference can degrade while accuracy is unchanged, or vice versa.
+**Failure modes.** *Bottleneck confound* — the component is necessary because many computations route through it, not because it implements the target one. *Off-manifold disruption* — zero or mean ablation pushes activations outside the training distribution. *Hydra effect* ([McGrath et al. 2023](https://arxiv.org/abs/2307.15771)) — the mechanism is distributed, and removing one component triggers compensatory activation in another. *Single-metric coupling* — logit difference can degrade while accuracy is unchanged, or vice versa.
 
 **Minimum reporting.** Ablation type and counterfactual distribution stated explicitly. Equal-size random-component baseline included. At least two behavioral metrics.
 
